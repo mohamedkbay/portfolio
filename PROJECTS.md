@@ -1,6 +1,6 @@
 # Project catalog
 
-27 projects across applications, platforms, business systems and websites. Each overview explains the purpose, my contribution and availability, with previews where available.
+28 projects across applications, platforms, business systems and websites. Each overview explains the purpose, my contribution and availability, with previews where available.
 
 [Visual gallery](README.md) · [Experience](EXPERIENCE.md) · [Main account](https://github.com/mohamedkbay)
 
@@ -29,6 +29,12 @@ An SMS API powered by your own Android phone and SIM. The phone keeps the durabl
 **Availability:** Early public release · website on Netlify and API/dashboard on Cloudflare · public source, Android test APK and integration kit. Live GitHub sign-in was verified on 9 November 2026; physical-device and carrier checks are still required.
 
 [Live website →](https://nabda-phone-api.netlify.app/) · [API dashboard](https://nabda-api.mohamed-kbay.workers.dev/dashboard) · [New interface & API overview →](projects/nabda.md) · [Source & setup](https://github.com/mohamedkbay/Nabda)
+
+## Exchange rates
+
+### LYD Rates API
+
+A Libyan exchange-rate API with matched-market averages, individual keys and owner-approved access. [View the terminal preview](assets/lyd-rates/terminal.png).
 
 ## Mobile & learning
 

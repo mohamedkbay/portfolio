@@ -41,6 +41,12 @@ An API for sending a text through your own Android phone and SIM. The phone keep
 [Live website →](https://nabda-phone-api.netlify.app/) · [API dashboard →](https://nabda-api.mohamed-kbay.workers.dev/dashboard) · [New interface & API overview →](projects/nabda.md) · [Source & setup →](https://github.com/mohamedkbay/Nabda)
 
 
+### LYD Rates API
+
+A terminal-style Libyan exchange-rate service for developers. Compare Mushir Tripoli and Dubai Street quotes for matching markets, or read prices per Libyan dinar. Live API access requires owner approval and an individual request quota.
+
+![LYD Rates API terminal and illustrative market preview](assets/lyd-rates/terminal.png)
+
 ### ROUIA Platform
 
 Arabic podcasts, shorts and an audio player that continues across internal navigation.
