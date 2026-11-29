@@ -43,7 +43,7 @@ An API for sending a text through your own Android phone and SIM. The phone keep
 
 ### LYD Rates API
 
-A terminal-style Libyan exchange-rate service for developers. Compare Mushir Tripoli and Dubai Street quotes for matching markets, or read prices per Libyan dinar. Live API access requires owner approval and an individual request quota.
+A terminal-style Libyan exchange-rate service for developers. Compare Mushir Tripoli and Dubai Street quotes for matching markets, or read prices per Libyan dinar. One subscription costs 50 LYD per month and includes unlimited feed requests after owner activation. [Open the developer reference](https://lyd-rates-api.mohamed-kbay.workers.dev/docs).
 
 ![LYD Rates API terminal and illustrative market preview](assets/lyd-rates/terminal.png)
 
