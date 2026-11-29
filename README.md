@@ -43,9 +43,13 @@ An API for sending a text through your own Android phone and SIM. The phone keep
 
 ### LYD Rates API
 
-A terminal-style Libyan exchange-rate service for developers. Get parallel-market quotes from Mushir Tripoli and official exchange rates from the Central Bank of Libya in one authenticated request. Both feeds include the value of one Libyan dinar in the foreign currency. One subscription costs 50 LYD per month and includes unlimited feed requests after owner activation. [Open the developer reference](https://lyd-rates-api.mohamed-kbay.workers.dev/docs).
+**Under development.** I’m building this API so Libyan apps can look up the value of one dinar at the official or parallel-market rate. One authenticated request returns both markets, each with its own source and date.
 
-![LYD Rates API terminal and illustrative market preview](assets/lyd-rates/terminal.png)
+<p align="center">
+<a href="projects/lyd-rates.md"><img src="assets/lyd-rates/terminal.png" width="680" alt="LYD Rates API terminal homepage with links to market previews, documentation and API access" /></a>
+</p>
+
+[Project and screenshots →](projects/lyd-rates.md) · [Market preview](https://lyd-rates-api.mohamed-kbay.workers.dev/markets) · [API reference](https://lyd-rates-api.mohamed-kbay.workers.dev/docs)
 
 ### ROUIA Platform
 

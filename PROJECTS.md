@@ -18,7 +18,7 @@ Arabic-first merchant software for product inventory, customer replies, orders, 
 
 [Current interfaces & project overview →](projects/reply.md) · [Live website](https://raply.ly/) · [Features](https://raply.ly/features) · [Plans](https://raply.ly/pricing)
 
-## Open-source API project
+## API projects
 
 ### Nabda
 
@@ -30,11 +30,11 @@ An SMS API powered by your own Android phone and SIM. The phone keeps the durabl
 
 [Live website →](https://nabda-phone-api.netlify.app/) · [API dashboard](https://nabda-api.mohamed-kbay.workers.dev/dashboard) · [New interface & API overview →](projects/nabda.md) · [Source & setup](https://github.com/mohamedkbay/Nabda)
 
-## Exchange rates
-
 ### LYD Rates API
 
-A Libyan exchange-rate API with matched-market averages, individual keys and owner-approved access. [View the terminal preview](assets/lyd-rates/terminal.png).
+**Under development.** My exchange-rate API for applications that need prices in Libyan dinars. It returns the Central Bank of Libya bulletin and Mushir Tripoli quotes in one request, with a separate result for each market.
+
+[Project and screenshots →](projects/lyd-rates.md) · [API reference](https://lyd-rates-api.mohamed-kbay.workers.dev/docs)
 
 ## Mobile & learning
 
